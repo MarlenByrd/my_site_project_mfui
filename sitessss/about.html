@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О нас - Крутой Сайт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html" class="active">О нас</a></li>
+            <li><a href="contact.html">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>😂 О НАС 😂</h1>
+        <p>Сборник самых свежих и смешных мемов!</p>
+    </header>
+
+    <main>
+        <section class="about-content">
+            <h2>Наша история</h2>
+            <p>Компания "Крутой Сайт" была основана в 2020 году группой энтузиастов, которые решили поделиться радостью и весельем со всем миром. Мы верим, что смех - это универсальный язык, который объединяет людей.</p>
+            
+            <div class="team-section">
+                <h2>Наша команда</h2>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <img src="https://i.pravatar.cc/150?img=1" alt="Член команды">
+                        <h3>Алексей</h3>
+                        <p>Главный мем-дизайнер</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="https://i.pravatar.cc/150?img=2" alt="Член команды">
+                        <h3>Мария</h3>
+                        <p>Котик-координатор</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="https://i.pravatar.cc/150?img=3" alt="Член команды">
+                        <h3>Дмитрий</h3>
+                        <p>Мастер веселья</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="meme-generator">
+            <h2>Создай свой мем!</h2>
+            <div class="generator-container">
+                <div class="meme-preview">
+                    <img id="memeTemplate" src="https://i.imgur.com/3vT3rZf.jpg" alt="Шаблон мема">
+                    <div class="text-top" id="topText">ВЕРХНИЙ ТЕКСТ</div>
+                    <div class="text-bottom" id="bottomText">НИЖНИЙ ТЕКСТ</div>
+                </div>
+                <div class="generator-controls">
+                    <input type="text" id="topTextInput" placeholder="Верхний текст">
+                    <input type="text" id="bottomTextInput" placeholder="Нижний текст">
+                    <button id="generateMeme">Создать мем!</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Крутой Сайт | Сделано с ❤️ и немного безумия</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
